@@ -1,1 +1,0 @@
-It will be good to record every experiment (including complete hyperparameters, i.e. learning rate scheduling, weight decay, dropout, other model settings, dataset and accuracy) in this lab wiki. It will relieve the trouble of figuring out others' training code and reproducing experiments.
